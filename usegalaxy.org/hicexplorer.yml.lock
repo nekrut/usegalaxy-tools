@@ -69,6 +69,7 @@ tools:
 - name: hicexplorer_chicviewpointbackgroundmodel
   owner: bgruening
   revisions:
+  - 462f7a0c85f6
   - 6f8debcf2ac9
   - 9d02f1819e81
   - c354255ff705
@@ -249,6 +250,7 @@ tools:
 - name: hicexplorer_hicnormalize
   owner: bgruening
   revisions:
+  - 200bd8e07e72
   - 2aa5b6b65197
   - 5e83c077e31d
   - 6d042c96aceb
@@ -344,6 +346,7 @@ tools:
   revisions:
   - 1de2276f633f
   - 27fe5cd1729c
+  - c7ee75442b80
   - df64cc4dfb4d
   - f36828ebdc54
   tool_panel_section_id: hicexplorer

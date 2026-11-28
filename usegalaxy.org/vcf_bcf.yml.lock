@@ -94,6 +94,7 @@ tools:
   owner: devteam
   revisions:
   - 11f62f071125
+  - 5f945f9e1207
   - fc5a64fdd5b2
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -107,6 +108,7 @@ tools:
   owner: devteam
   revisions:
   - 254f285dbaaa
+  - 4e363d204ff6
   - f1852ecef841
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -142,6 +144,7 @@ tools:
 - name: vcfannotategenotypes
   owner: devteam
   revisions:
+  - 3eacf0e5afd4
   - 70bc6ced57f7
   - 84959112d9a6
   tool_panel_section_id: vcf_bcf
@@ -211,6 +214,7 @@ tools:
   - 5fce85148ed1
   - a850902cac64
   - c9c5718edc19
+  - caa6224bafa9
   - e53501abf992
   - fc19c09a8beb
   - fdec14f69010
@@ -265,6 +269,7 @@ tools:
   owner: iuc
   revisions:
   - 0117c6d2ab96
+  - 166d21fae98e
   - 277719af4dd7
   - 3502f0e1f0e4
   - 46fcafba49ec
@@ -349,6 +354,7 @@ tools:
   - 57f36434474f
   - 63aabc920911
   - 9ece72700ca9
+  - 9f504b8ef13e
   - d7d1663559e9
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -380,6 +386,7 @@ tools:
   - 94e91cca87b2
   - 99f4a81a47be
   - a12844ca467a
+  - daacf86ef5c5
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_stats
@@ -463,6 +470,7 @@ tools:
   - 05f317e50e61
   - 08296952d12f
   - 5ee777f9db23
+  - 65595c20844e
   - 74303445f6bd
   - 81426b3cf18b
   - 874cc12ae316
@@ -540,6 +548,7 @@ tools:
   - 0238f68ad641
   - 143796b504eb
   - 4891338c6c54
+  - 55b81de8596e
   - 61dfbc82ffc8
   - 635532ff1ac9
   - 6d35a3780bfd
