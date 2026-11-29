@@ -53,6 +53,7 @@ tools:
   - 55e35e9203cf
   - 923dcc644832
   - 93dd15e13e6a
+  - a82bed364e1a
   - d0a337ddf062
   - d330b3082107
   - fb9e030ffae4
@@ -161,6 +162,7 @@ tools:
   revisions:
   - 0bff0ee0683a
   - 49776718ae90
+  - 713f9dd0f77e
   - a4b734cd253b
   - f911a64454fb
   tool_panel_section_id: single_cell
@@ -285,6 +287,7 @@ tools:
   - c0a80a16560f
   - c5d3684f7c4c
   - d86cb2ce311b
+  - f096e702f7d4
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: scanpy_normalize
