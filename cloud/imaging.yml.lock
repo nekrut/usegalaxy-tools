@@ -9,11 +9,13 @@ tools:
   - 1b7e67168732
   - 59e9798010ce
   - d51310ab328a
+  - d6b86121783c
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: 2d_histogram_equalization
   owner: imgteam
   revisions:
+  - 890fa2e84b26
   - 99e0ef91ea5e
   - b1c2c210813c
   tool_panel_section_id: imaging
@@ -24,11 +26,13 @@ tools:
   - 2ee04d2ebdcf
   - 50fa6150e340
   - 699a5e9146b3
+  - fbbce5797b62
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: bfconvert
   owner: imgteam
   revisions:
+  - f0242f99a175
   - fa8ce46a95bb
   - fcadded98e61
   tool_panel_section_id: imaging
@@ -119,6 +123,7 @@ tools:
 - name: spot_detection_2d
   owner: imgteam
   revisions:
+  - 1a03fcd4fa80
   - 73efacdaf71a
   - d78372040976
   - e8c9e104e109
